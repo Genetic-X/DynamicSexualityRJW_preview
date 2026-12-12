@@ -20,8 +20,8 @@ A lightweight mod for **RimWorld 1.6** that makes a colonist's sexual orientatio
 ## Compatibility
 - **Rimpsyche - Sexuality:** Not tested yet, but running both mods together will likely cause conflicts.
 - **Rimpsyche - Personality Core:** Safe to use together, as it does not interfere with RJW's romantic or sexual interactions.
-- ** Mods that actively overwrite or enforce attraction/orientation rules every tick or on load (such as ''Rimpsyche - Sexuality'' or ''Everyone is Queer'') may conflict with dynamic progression.
-- Rimworld 1.6
+- **Mods that actively overwrite or enforce attraction/orientation rules every tick or on load (such as ''Rimpsyche - Sexuality'' or ''Everyone is Queer'') may conflict with dynamic progression.
+- **Rimworld 1.6
 
 ## Feedback, Bugs & Suggestions
 Found a bug, a strange behavior, or an incompatibility? Have an idea or feature suggestion for the mod? Feel free to leave a comment — I will read every single message.
